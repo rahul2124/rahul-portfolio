@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul V | Java Backend Developer</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#020617;color:#e2e8f0;overflow-x:hidden;}
+
+/* PROGRESS */
+#progressBar{
+position:fixed;top:0;left:0;height:4px;background:#38bdf8;width:0%;z-index:2000;
+}
+
+/* NAV */
+nav{
+position:fixed;width:100%;top:0;
+background:rgba(2,6,23,0.7);backdrop-filter:blur(10px);
+padding:15px;z-index:1000;
+}
+nav div{display:flex;justify-content:center;gap:25px;}
+nav a{color:#cbd5f5;text-decoration:none;position:relative;}
+nav a::after{content:'';position:absolute;width:0;height:2px;background:#38bdf8;left:0;bottom:-5px;transition:.3s;}
+nav a:hover::after{width:100%;}
+
+/* HERO */
+header{
+height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+background:linear-gradient(135deg,#020617,#0f172a,#1e293b);
+position:relative;
+}
+
+#bgCanvas{position:absolute;width:100%;height:100%;z-index:0;}
+header *{position:relative;z-index:1;}
+
+header h1{
+font-size:4rem;
+background:linear-gradient(90deg,#38bdf8,#6366f1);
+-webkit-background-clip:text;color:transparent;
+}
+
+.btn{
+margin-top:15px;padding:10px 20px;
+background:#38bdf8;color:#020617;border-radius:25px;
+text-decoration:none;font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+padding:90px 10%;
+border-top:1px solid rgba(255,255,255,0.05);
+opacity:0;transform:translateY(40px);transition:.6s;
+}
+h2{text-align:center;color:#38bdf8;margin-bottom:40px;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(30,41,59,0.5);
+padding:20px;border-radius:12px;
+transition:.4s;
+}
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 20px rgba(56,189,248,0.3);
+}
+
+ul{padding-left:20px;margin-top:10px;}
+
+/* TIMELINE */
+.timeline{display:flex;flex-direction:column;gap:30px;}
+.exp-card{border-left:2px solid #38bdf8;padding-left:20px;}
+.exp-header{display:flex;justify-content:space-between;margin-bottom:10px;}
+.exp-header span{color:#38bdf8;font-size:13px;}
+
+footer{text-align:center;padding:20px;color:#64748b;}
+</style>
+</head>
+
+<body>
+
+<div id="progressBar"></div>
+
+<nav>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header>
+<canvas id="bgCanvas"></canvas>
+
+<h1>Rahul V</h1>
+<h2 id="typing"></h2>
+<p>Java • Spring Boot • Microservices • REST APIs</p>
+
+<a href="#projects" class="btn">View Work</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+
+<p style="max-width:900px;margin:auto;text-align:center;line-height:1.7;color:#cbd5f5;">
+
+Java Backend Developer with <strong>2+ years of hands-on experience</strong> in designing, developing, and deploying scalable enterprise applications using <strong>Java, Spring Boot, and Microservices architecture</strong>.
+
+<br><br>
+
+Proficient in building <strong>secure RESTful APIs</strong> with Spring Security and JWT, optimizing database performance using <strong>MySQL and JPA/Hibernate</strong>, and implementing high-performance backend systems focused on scalability and maintainability.
+
+<br><br>
+
+Experienced in applying <strong>OOP principles and SOLID design patterns</strong>, automating processes using <strong>Quartz Scheduler</strong>, and working in Agile environments to deliver reliable, production-ready solutions.
+
+<br><br>
+
+Passionate about building efficient backend systems and continuously improving performance, reliability, and system design.
+
+</p>
+
+</section>
+
+<section>
+<h2>Impact</h2>
+<div class="grid">
+<div class="card" style="text-align:center;"><h1>5000+</h1><p>Users Supported</p></div>
+<div class="card" style="text-align:center;"><h1>50+</h1><p>APIs Built</p></div>
+<div class="card" style="text-align:center;"><h1>45%</h1><p>Performance Boost</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="grid">
+
+<!-- PROGRAMMING -->
+<div class="card">
+    <h3>💻 Programming</h3>
+    <p>Java (Java 8+), SQL</p>
+</div>
+
+<!-- BACKEND -->
+<div class="card">
+    <h3>⚙️ Backend Development</h3>
+    <p>Spring Boot, Spring MVC, REST APIs, Microservices</p>
+</div>
+
+<!-- SECURITY -->
+<div class="card">
+    <h3>🔐 Security</h3>
+    <p>Spring Security, JWT Authentication</p>
+</div>
+
+<!-- DATABASE -->
+<div class="card">
+    <h3>🗄️ Database</h3>
+    <p>MySQL, PostgreSQL, Hibernate (JPA)</p>
+</div>
+
+<!-- TOOLS -->
+<div class="card">
+    <h3>🛠️ Tools & DevOps</h3>
+    <p>Git, GitHub, Maven, Postman, Swagger</p>
+</div>
+
+<!-- CONCEPTS -->
+<div class="card">
+    <h3>📚 Concepts</h3>
+    <p>OOP, SOLID Principles, SDLC, Agile Methodology</p>
+</div>
+
+<!-- SPECIAL -->
+<div class="card">
+    <h3>🚀 Specialization</h3>
+    <p>API Development, Performance Optimization, Quartz Scheduler</p>
+</div>
+
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+
+<div class="timeline">
+
+<!-- VIT -->
+<div class="card exp-card">
+
+    <div class="exp-header">
+        <div>
+            <h3>Junior Programmer</h3>
+            <p style="color:#94a3b8;">VIT Bhopal University • Chennai, India</p>
+        </div>
+        <span>Sep 2025 – Present</span>
+    </div>
+
+    <p style="margin-top:10px;color:#38bdf8;font-weight:500;">Key Achievements:</p>
+
+    <ul>
+        <li>Designed scalable microservices-based backend systems using Spring Boot, supporting 5,000+ users and improving system scalability by 30%</li>
+        <li>Developed secure REST APIs using Spring Security (JWT) and optimized database queries, reducing response time by 20% and improving performance by 25%</li>
+        <li>Implemented inter-service communication, automated scheduled tasks, and documented APIs using Swagger, increasing development efficiency by 35%</li>
+    </ul>
+
+</div>
+
+<!-- ARFFY -->
+<div class="card exp-card">
+
+    <div class="exp-header">
+        <div>
+            <h3>Junior Software Developer</h3>
+            <p style="color:#94a3b8;">Arffy Technologies • Bangalore, India</p>
+        </div>
+        <span>Feb 2025 – Aug 2025</span>
+    </div>
+
+    <p style="margin-top:10px;color:#38bdf8;font-weight:500;">Key Achievements:</p>
+
+    <ul>
+        <li>Developed 15+ RESTful APIs using Spring Boot microservices, improving system modularity by 30% and ensuring high scalability</li>
+        <li>Enhanced data persistence (Hibernate/JPA), optimized SQL queries, and strengthened validation, improving performance by 25% and reliability by 20%</li>
+        <li>Automated jobs using Quartz (reducing manual effort by 80%), integrated APIs, and collaborated in Agile teams to deliver 100% on-time releases</li>
+    </ul>
+
+</div>
+
+<!-- BRIMMA -->
+<div class="card exp-card">
+
+    <div class="exp-header">
+        <div>
+            <h3>Engineering Partner – Java Developer</h3>
+            <p style="color:#94a3b8;">Brimma Tech • Chennai, India</p>
+        </div>
+        <span>May 2023 – Mar 2024</span>
+    </div>
+
+    <p style="margin-top:10px;color:#38bdf8;font-weight:500;">Key Achievements:</p>
+
+    <ul>
+        <li>Built scalable backend modules using Spring Boot and JDBC, improving processing efficiency by 30% and system performance by 25%</li>
+        <li>Developed secure REST APIs with optimized response handling, reducing latency by 25% and enhancing user experience</li>
+        <li>Applied OOP and SOLID principles to improve code maintainability by 35% and support scalable architecture</li>
+        <li>Performed API testing and validation using Postman and Swagger, reducing debugging time by 20% and ensuring high-quality releases</li>
+    </ul>
+
+</div>
+
+</div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<!-- PROJECT 1 -->
+<div class="card">
+
+    <h3>🏏 Cricket Live Score Application</h3>
+
+    <p style="color:#94a3b8;margin-bottom:10px;">
+        Spring Boot • MySQL • REST APIs
+    </p>
+
+    <ul>
+        <li>Developed a real-time backend system using Spring Boot to handle live scores and player statistics</li>
+        <li>Optimized database queries, reducing response time by 20%</li>
+        <li>Designed scalable and secure REST APIs for high-performance data handling</li>
+    </ul>
+
+</div>
+
+<!-- PROJECT 2 -->
+<div class="card">
+
+    <h3>📊 Automated Report Generation & Email Notification System</h3>
+
+    <p style="color:#94a3b8;margin-bottom:10px;">
+        Spring Boot • Quartz Scheduler • Apache POI • JavaMail
+    </p>
+
+    <ul>
+        <li>Built an automated reporting system using Spring Boot and Quartz Scheduler, reducing manual effort by 80%</li>
+        <li>Generated Excel reports using Apache POI and integrated email notifications via JavaMail API, accelerating report delivery by 40%</li>
+        <li>Implemented multi-threading and robust error logging, improving system reliability by 35%</li>
+    </ul>
+
+</div>
+
+</div>
+</section>
+<section id="education">
+<h2>Education</h2>
+
+<div class="grid">
+
+<div class="card" style="max-width:650px;margin:auto;text-align:center;">
+
+    <h3 style="margin-bottom:8px;">
+        B.E – Electrical and Electronics Engineering
+    </h3>
+
+    <p style="color:#38bdf8;font-weight:500;font-size:16px;">
+        CGPA: 7.13
+    </p>
+
+    <p style="margin-top:10px;color:#cbd5f5;">
+        National Engineering College, Kovilpatti, India
+    </p>
+
+    <p style="color:#94a3b8;margin-top:5px;">
+        2019 – 2023
+    </p>
+</div>
+
+</div>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="grid">
+
+<!-- EMAIL -->
+<div class="card" style="text-align:center;">
+    <h3>📧 Email</h3>
+    <p>
+        <a href="mailto:rahulseeni2000@gmail.com">
+            rahulseeni2000@gmail.com
+        </a>
+    </p>
+</div>
+
+<!-- LINKEDIN -->
+<div class="card" style="text-align:center;">
+    <h3>🔗 LinkedIn</h3>
+    <p>
+        <a href="https://www.linkedin.com/in/rahul-v-2111ra/" target="_blank">
+            View Profile
+        </a>
+    </p>
+</div>
+
+<!-- GITHUB -->
+<div class="card" style="text-align:center;">
+    <h3>💻 GitHub</h3>
+    <p>
+        <a href="https://github.com/rahul2124" target="_blank">
+            View Projects
+        </a>
+    </p>
+</div>
+
+</div>
+
+<!-- CALL TO ACTION -->
+<div style="text-align:center;margin-top:40px;">
+    <p style="color:#94a3b8;margin-bottom:15px;">
+        Open to opportunities • Let’s build something impactful 🚀
+    </p>
+
+    <a href="mailto:rahulseeni2000@gmail.com" class="btn">
+        Hire Me
+    </a>
+</div>
+
+</section>
+
+<footer>
+
+<div style="text-align:center;">
+
+    <h3 style="margin-bottom:8px;">Rahul V</h3>
+
+    <p style="color:#94a3b8;margin-bottom:12px;">
+        Java Backend Developer • Building scalable systems
+    </p>
+
+   
+    <p style="color:#64748b;font-size:14px;">
+        © 2026 Rahul V • All rights reserved
+    </p>
+
+</div>
+
+</footer>
+
+<a href="mailto:rahulseeni2000@gmail.com"
+style="position:fixed;bottom:20px;right:20px;
+background:#38bdf8;color:#000;padding:12px 18px;border-radius:30px;">
+Hire Me 🚀
+</a>
+
+<script>
+
+/* typing */
+let txt="Java Backend Developer",i=0;
+function type(){if(i<txt.length){
+document.getElementById("typing").innerHTML+=txt[i++];
+setTimeout(type,60);}}type();
+
+/* scroll */
+window.onscroll=()=>{
+let s=document.documentElement.scrollTop;
+let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+document.getElementById("progressBar").style.width=(s/h)*100+"%";
+};
+
+/* animation */
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){
+sec.style.opacity=1;
+sec.style.transform="translateY(0)";
+}
+});
+});
+
+/* particles */
+const canvas=document.getElementById("bgCanvas");
+const ctx=canvas.getContext("2d");
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let p=[];
+for(let i=0;i<60;i++){
+p.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*2,dx:Math.random()-0.5,dy:Math.random()-0.5});
+}
+function anim(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+p.forEach(a=>{
+ctx.beginPath();
+ctx.arc(a.x,a.y,a.r,0,Math.PI*2);
+ctx.fillStyle="#38bdf8";
+ctx.fill();
+a.x+=a.dx;a.y+=a.dy;
+});
+requestAnimationFrame(anim);
+}
+anim();
+
+</script>
+
+</body>
+</html>
